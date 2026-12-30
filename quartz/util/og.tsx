@@ -1,7 +1,7 @@
-import { FontWeight, SatoriOptions } from "satori/wasm"
+import { FontWeight, SatoriOptions } from "satori"
 import { GlobalConfiguration } from "../cfg"
 import { QuartzPluginData } from "../plugins/vfile"
-import { JSXInternal } from "preact/src/jsx"
+import type { JSX } from "preact"
 import { ThemeKey } from "./theme"
 
 /**
@@ -92,7 +92,7 @@ export type SocialImageOptions = {
     description: string,
     fonts: SatoriOptions["fonts"],
     fileData: QuartzPluginData,
-  ) => JSXInternal.Element
+  ) => JSX.Element
 }
 
 export type UserOpts = Omit<SocialImageOptions, "imageStructure">

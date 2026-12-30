@@ -94,7 +94,7 @@ public interface Moveable {
 ```java
 public interface Powered extends Moveable {
     double SPEED_LIMIT = 95;
-    
+
     double milesPerGallon();
 }
 ```
@@ -150,7 +150,7 @@ public interface Comparable<T> {
 ```java
 public interface Collection {
     int size();
-    
+
     default boolean isEmpty() {return size() == 0;}
 }
 ```
@@ -582,15 +582,15 @@ repeat(10, i -> System.out.println("Countdown: " + (9 - i)));
 class TalkingClock {
     private int interval;
     private boolean beep;
-    
+
     public TalkingClock(int interval, boolean beep) {
         // ...
     }
-    
+
     public void start() {
         // ...
     }
-    
+
     public class TimePrinter implements ActionListener {
         public void actionPerformed(ActionEvent event) {
             System.out.println("At the tone, the time is " + Instant.ofEpochMilli(event.getWhen()));
@@ -687,11 +687,11 @@ TalkingClock.TimePrinter listener = jabberer.new TimePrinter();
 class TalkingClock {
     private int interval;
     private boolean beep;
-    
+
     public TalkingClock(int interval, boolean beep) {
         // ...
     }
-    
+
     public void start() {
         class TimePrinter implements ActionListener {
             public void actionPerformed(ActionEvent event) {

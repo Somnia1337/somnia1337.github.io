@@ -7,17 +7,17 @@ I was incredulous when I read [this observation from Reginald Braithwaite](http:
 The author he's referring to is Imran, who is evidently [turning away lots of programmers who can't write a simple program](http://tickletux.wordpress.com/2007/01/24/using-fizzbuzz-to-find-developers-who-grok-coding/?ref=blog.codinghorror.com):
 
 > After a fair bit of trial and error I've discovered that people who struggle to code don't just struggle on big problems, or even smallish problems (i.e. write a implementation of a linked list). _They struggle with tiny problems_.
-> 
+>
 > So I set out to develop questions that can identify this kind of developer and came up with a class of questions I call "FizzBuzz Questions" named after a game children often play (or are made to play) in schools in the UK. An example of a Fizz-Buzz question is the following:
-> 
+>
 > Write a program that prints the numbers from 1 to 100. But for multiples of three print "Fizz" instead of the number and for the multiples of five print "Buzz". For numbers which are multiples of both three and five print "FizzBuzz".
-> 
+>
 > Most good programmers should be able to write out on paper a program which does this in a under a couple of minutes. Want to know something scary? **The majority of comp sci graduates can't. I've also seen self-proclaimed senior programmers take more than 10-15 minutes to write a solution.**
 
 Dan Kegel [had a similar experience hiring entry-level programmers](http://www.kegel.com/academy/getting-hired.html?ref=blog.codinghorror.com):
 
 > A surprisingly large fraction of applicants, even those with masters' degrees and PhDs in computer science, fail during interviews when asked to carry out basic programming tasks. For example, I've personally interviewed graduates who can't answer "Write a loop that counts from 1 to 10" or "What's the number after F in hexadecimal?" Less trivially, I've interviewed many candidates who can't use recursion to solve a real problem. These are basic skills; anyone who lacks them probably hasn't done much programming.
-> 
+>
 > Speaking on behalf of software engineers who have to interview prospective new hires, I can safely say that we're tired of talking to candidates who can't program their way out of a paper bag. If you can successfully write a loop that goes from 1 to 10 in every language on your resume, can do simple arithmetic without a calculator, and can use recursion to solve a real problem, you're already ahead of the pack!
 
 Between Reginald, Dan, and Imran, I'm starting to get a little worried. I'm more than willing to cut freshly minted software developers slack at the beginning of their career. Everybody has to start somewhere. But **I am disturbed and appalled that any so-called programmer would apply for a job without being able to write the simplest of programs.** That's a slap in the face to anyone who writes software for a living.

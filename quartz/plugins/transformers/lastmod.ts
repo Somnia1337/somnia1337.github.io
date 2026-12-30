@@ -66,8 +66,9 @@ export const CreatedModifiedDate: QuartzTransformerPlugin<Partial<Options>> = (u
                 } catch {
                   console.log(
                     chalk.yellow(
-                      `\nWarning: ${file.data
-                        .filePath!} isn't yet tracked by git, last modification date is not available for this file`,
+                      `\nWarning: ${
+                        file.data.filePath!
+                      } isn't yet tracked by git, last modification date is not available for this file`,
                     ),
                   )
                 }

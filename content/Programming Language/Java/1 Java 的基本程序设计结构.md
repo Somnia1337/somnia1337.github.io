@@ -38,12 +38,12 @@ public class HelloJava {
 
 ### 1) 整型
 
-| 类型 | 存储大小/字节 |
-| ---- | ---- |
-| byte | 1 |
-| short | 2 |
-| int | 4 |
-| long | 8 |
+| 类型  | 存储大小/字节 |
+| ----- | ------------- |
+| byte  | 1             |
+| short | 2             |
+| int   | 4             |
+| long  | 8             |
 
 Java 中整型的取值范围与具体平台无关，无论移植到哪里，一个类型的存储大小都不改变。
 
@@ -60,10 +60,10 @@ Java 中整型的取值范围与具体平台无关，无论移植到哪里，一
 
 ### 2) 浮点类型
 
-| 类型 | 存储大小/字节 |
-| ---- | ---- |
-| float | 4 |
-| double | 8 |
+| 类型   | 存储大小/字节 |
+| ------ | ------------- |
+| float  | 4             |
+| double | 8             |
 
 `float` 值有后缀 `F/f`，没有后缀的小数默认为 `double`，也可以为 `double` 值添加后缀 `D/d`。
 
@@ -111,7 +111,7 @@ final double CM_PER_INCH = 2.54;
 ```java
 public class Constants {
     public static final double d = 2.54;
-    
+
     public static void main(String args[]) {
         double w = 8.5;
         double h = 11;
@@ -619,10 +619,10 @@ int[] c = b;
 
 创建一个——
 
-  - 数字数组时，所有元素默认初始化为 `0`。
-  - `boolean` 数组时，所有元素默认初始化为 `false`。
-  - 对象（比如字符串）数组时，所有元素默认初始化为 `null`（表示没有指向对象）。
-  
+- 数字数组时，所有元素默认初始化为 `0`。
+- `boolean` 数组时，所有元素默认初始化为 `false`。
+- 对象（比如字符串）数组时，所有元素默认初始化为 `null`（表示没有指向对象）。
+
 **方法 length**：返回数组的长度。
 
 ```java

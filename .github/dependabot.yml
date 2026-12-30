@@ -5,8 +5,9 @@ updates:
     schedule:
       interval: "weekly"
     groups:
-      production-dependencies:
+      npm-dependencies:
         applies-to: "version-updates"
+        update-types: ["minor", "patch"]
         patterns:
           - "*"
   - package-ecosystem: "github-actions"
@@ -16,5 +17,6 @@ updates:
     groups:
       ci-dependencies:
         applies-to: "version-updates"
+        update-types: ["minor", "patch"]
         patterns:
           - "*"
