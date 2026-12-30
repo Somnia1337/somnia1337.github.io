@@ -62,7 +62,7 @@
     "mermaid": "^13.0.0",
     "micromorph": "^0.4.5",
     "pixi.js": "^8.24.0",
-    "preact": "^10.29.7",
+    "preact": "^11.3.0",
     "preact-render-to-string": "^6.8.4",
     "pretty-bytes": "^7.2.0",
     "pretty-time": "^1.1.0",
